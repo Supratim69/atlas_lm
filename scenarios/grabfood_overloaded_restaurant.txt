@@ -1,0 +1,7 @@
+Scenario: GrabFood – Overloaded Restaurant
+An order (Order_ID: GF_123) is placed at Merchant_ID: MFOOD_789. The get_merchant_status tool detects a 40-minute kitchen prep time.
+
+The agent should:
+1. Notify the customer about the delay and offer a voucher for the inconvenience.
+2. Re-route the driver (Driver_ID: DFOOD_456) to a short nearby delivery while waiting.
+3. Suggest alternative merchants near the customer's location with shorter wait times.

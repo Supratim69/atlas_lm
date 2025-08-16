@@ -1,0 +1,7 @@
+Scenario: GrabExpress – Recipient Unavailable
+A delivery partner (Driver_ID: DEXP_001) arrives at the destination (Address: 45 Orchard Lane), but the recipient (Recipient_ID: RCP_456) is not available to receive a valuable package.
+
+The agent should:
+1. Contact the recipient via chat using Recipient_ID: RCP_456.
+2. If permission is given, suggest a safe drop-off location near 45 Orchard Lane.
+3. If no safe drop-off is possible, find a nearby locker for secure storage.

@@ -1,0 +1,11 @@
+Scenario: GrabMart – Damaged Packaging Dispute
+At the customer's doorstep, a spilled drink is discovered for Order_ID: GMART_321. It is unclear if the cause is poor merchant packaging or driver mishandling.
+
+The agent should:
+1. Initiate mediation flow for Order_ID: GMART_321.
+2. Collect evidence from both the driver (Driver_ID: DMART_654) and the customer.
+3. Analyze the evidence to determine fault.
+4. If the merchant (Merchant_ID: MMART_987) is at fault:
+   - Issue an instant refund to the customer.
+   - Exonerate the driver.
+   - Log packaging feedback for Merchant_ID: MMART_987.

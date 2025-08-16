@@ -1,0 +1,7 @@
+Scenario: GrabCar – Sudden Traffic Obstruction
+A passenger is on an urgent trip from Downtown Plaza to the airport. The check_traffic tool detects a major accident on Main Street.
+
+The agent should:
+1. Calculate an alternative route from Downtown Plaza to the airport.
+2. Notify the passenger and driver of the new route and ETA.
+3. Check the status of flight FLT_789 to reduce passenger anxiety.
